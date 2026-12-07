@@ -1,0 +1,13 @@
+---
+layout: base
+title: Life
+---
+<h1>Just my life</h1>
+
+<ul>
+  {% for life in site.life %}
+    <li>
+      <h2><a href="{{ life.url }}">{{ life.title }}</a></h2>
+    </li>
+  {% endfor %}
+</ul>
