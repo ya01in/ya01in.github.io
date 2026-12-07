@@ -14,7 +14,7 @@ end
 platforms :windows do
   gem "tzinfo", ">= 1", "< 3"
   gem "tzinfo-data"
-  gem "wdm", "~> 0.1.1"
+  # gem "wdm", "~> 0.1.1"
 end
 
 # Keep JRuby specific gem separate
@@ -24,4 +24,3 @@ end
 
 # Essential for Ruby 3.0+ to prevent "cannot load such file -- webrick"
 gem "webrick", "~> 1.8"
-
