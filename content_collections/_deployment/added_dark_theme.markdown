@@ -5,15 +5,19 @@ title: "Adding dark theme to default jekyll theme for github page"
 
 ## Problem
 
-minima of the default jekyll theme is the best for just recording, but as a programmer, no interface is perfect without dark mode.
+minima of the default jekyll theme is the best for just recording, but as a
+programmer, no interface is perfect without dark mode.
 
 ## Cause
 
-the github-pages support on its component are rarely updated, as the time of this record, the support on minima is still `2.5.1`, and the latest minima on github is 3.0
+the github-pages support on its component are rarely updated, as the time of
+this record, the support on minima is still `2.5.1`, and the latest minima on
+github is 3.0
 
 ## Solution
 
-with a bit of researching, with a little tweak in config can force the jekyll to use the latest minima by pulling from its github repository.
+with a bit of researching, with a little tweak in config can force the jekyll
+to use the latest minima by pulling from its github repository.
 
 1. change theme setting in _config.yml
 
@@ -27,4 +31,4 @@ with a bit of researching, with a little tweak in config can force the jekyll to
 
 ## Reference
 
-1. [stack overflow: Does minima dark skin work on github pages?](https://stackoverflow.com/questions/68518590/does-minima-dark-skin-work-on-github-pages)
+1. [Newbie problems with wdm errors](https://talk.jekyllrb.com/t/newbie-problems-with-wdm-errors/9233)
